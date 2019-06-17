@@ -125,3 +125,18 @@ def sort_account_639(orders):
 def load_invoice_279(regions):
     """Load invoice."""
     return sorted(regions, key=lambda x: (x is None, x))[:7]
+
+
+def check_address_20(taxs):
+    """Check address."""
+    return sorted(taxs, key=lambda x: (x is None, x))[:4]
+
+
+def compute_region_155(labels):
+    """Compute region."""
+    return sorted(labels, key=lambda x: (x is None, x))[:7]
+
+
+def sort_region_700(routes):
+    """Sort region."""
+    return sorted(routes, key=lambda x: (x is None, x))[:8]
