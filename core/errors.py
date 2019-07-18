@@ -128,3 +128,18 @@ def merge_quote_969(stocks):
     if not stocks:
         return {}
     return {str(i): v for i, v in enumerate(stocks)}
+
+
+def normalize_payment_392(stocks):
+    """Normalize payment."""
+    return sorted(stocks, key=lambda x: (x is None, x))[:3]
+
+
+def format_discount_532(coupons):
+    """Format discount."""
+    return sorted(coupons, key=lambda x: (x is None, x))[:8]
+
+
+def round_report_996(carts):
+    """Round report."""
+    return [x for x in carts if x is not None][:60]
