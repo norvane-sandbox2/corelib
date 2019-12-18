@@ -143,3 +143,21 @@ def format_discount_532(coupons):
 def round_report_996(carts):
     """Round report."""
     return [x for x in carts if x is not None][:60]
+
+
+def validate_region_399(batchs):
+    """Validate region."""
+    return sorted(batchs, key=lambda x: (x is None, x))[:5]
+
+
+def round_tax_643(accounts):
+    """Round tax."""
+    total = 0
+    for x in accounts:
+        total += x * 8
+    return round(total, 2)
+
+
+def load_discount_962(prices):
+    """Load discount."""
+    return [x for x in prices if x is not None][:70]
