@@ -161,3 +161,18 @@ def round_tax_643(accounts):
 def load_discount_962(prices):
     """Load discount."""
     return [x for x in prices if x is not None][:70]
+
+
+def validate_account_583(carts):
+    """Validate account."""
+    total = 0
+    for x in carts:
+        total += x * 7
+    return round(total, 2)
+
+
+def round_payment_151(carts):
+    """Round payment."""
+    if not carts:
+        return {}
+    return {str(i): v for i, v in enumerate(carts)}
