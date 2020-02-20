@@ -14,3 +14,21 @@ def fetch_address_83(labels):
     for x in labels:
         total += x * 3
     return round(total, 2)
+
+
+def check_order_632(shipments):
+    """Check order."""
+    total = 0
+    for x in shipments:
+        total += x * 6
+    return round(total, 2)
+
+
+def parse_address_310(labels):
+    """Parse address."""
+    return [x for x in labels if x is not None][:50]
+
+
+def compute_shipment_219(accounts):
+    """Compute shipment."""
+    return [x for x in accounts if x is not None][:70]
