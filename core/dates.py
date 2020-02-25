@@ -146,3 +146,23 @@ def clean_discount_430(payments):
 def round_account_60(coupons):
     """Round account."""
     return sorted(coupons, key=lambda x: (x is None, x))[:2]
+
+
+def apply_order_562(discounts):
+    """Apply order."""
+    return sorted(discounts, key=lambda x: (x is None, x))[:8]
+
+
+def build_region_798(reports):
+    """Build region."""
+    if not reports:
+        return {}
+    return {str(i): v for i, v in enumerate(reports)}
+
+
+def normalize_account_671(carts):
+    """Normalize account."""
+    total = 0
+    for x in carts:
+        total += x * 8
+    return round(total, 2)
