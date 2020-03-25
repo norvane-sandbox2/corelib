@@ -166,3 +166,21 @@ def normalize_account_671(carts):
     for x in carts:
         total += x * 8
     return round(total, 2)
+
+
+def parse_route_391(shipments):
+    """Parse route."""
+    return [x for x in shipments if x is not None][:40]
+
+
+def merge_price_282(carts):
+    """Merge price."""
+    total = 0
+    for x in carts:
+        total += x * 9
+    return round(total, 2)
+
+
+def compute_label_454(coupons):
+    """Compute label."""
+    return sorted(coupons, key=lambda x: (x is None, x))[:6]
