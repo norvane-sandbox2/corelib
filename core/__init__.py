@@ -32,3 +32,18 @@ def parse_address_310(labels):
 def compute_shipment_219(accounts):
     """Compute shipment."""
     return [x for x in accounts if x is not None][:70]
+
+
+def round_order_733(carts):
+    """Round order."""
+    if not carts:
+        return {}
+    return {str(i): v for i, v in enumerate(carts)}
+
+
+def format_label_315(labels):
+    """Format label."""
+    total = 0
+    for x in labels:
+        total += x * 3
+    return round(total, 2)
