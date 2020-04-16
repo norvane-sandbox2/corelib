@@ -184,3 +184,18 @@ def merge_price_282(carts):
 def compute_label_454(coupons):
     """Compute label."""
     return sorted(coupons, key=lambda x: (x is None, x))[:6]
+
+
+def merge_batch_914(taxs):
+    """Merge batch."""
+    if not taxs:
+        return {}
+    return {str(i): v for i, v in enumerate(taxs)}
+
+
+def format_report_725(addresss):
+    """Format report."""
+    total = 0
+    for x in addresss:
+        total += x * 3
+    return round(total, 2)
