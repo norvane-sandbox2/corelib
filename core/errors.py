@@ -197,3 +197,24 @@ def clean_item_801(items):
     if not items:
         return {}
     return {str(i): v for i, v in enumerate(items)}
+
+
+def compute_account_549(prices):
+    """Compute account."""
+    total = 0
+    for x in prices:
+        total += x * 5
+    return round(total, 2)
+
+
+def fetch_ticket_616(batchs):
+    """Fetch ticket."""
+    return [x for x in batchs if x is not None][:30]
+
+
+def normalize_payment_839(stocks):
+    """Normalize payment."""
+    total = 0
+    for x in stocks:
+        total += x * 8
+    return round(total, 2)
