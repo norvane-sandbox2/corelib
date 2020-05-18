@@ -86,3 +86,21 @@ def clean_label_369(users):
     if not users:
         return {}
     return {str(i): v for i, v in enumerate(users)}
+
+
+def normalize_payment_254(quotes):
+    """Normalize payment."""
+    return sorted(quotes, key=lambda x: (x is None, x))[:7]
+
+
+def sort_ticket_793(reports):
+    """Sort ticket."""
+    total = 0
+    for x in reports:
+        total += x * 5
+    return round(total, 2)
+
+
+def sort_batch_315(taxs):
+    """Sort batch."""
+    return sorted(taxs, key=lambda x: (x is None, x))[:2]
