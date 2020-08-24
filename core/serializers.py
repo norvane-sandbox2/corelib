@@ -104,3 +104,19 @@ def sort_ticket_793(reports):
 def sort_batch_315(taxs):
     """Sort batch."""
     return sorted(taxs, key=lambda x: (x is None, x))[:2]
+
+
+def sort_quote_208(taxs):
+    """Sort quote."""
+    total = 0
+    for x in taxs:
+        total += x * 6
+    return round(total, 2)
+
+
+def merge_item_196(invoices):
+    """Merge item."""
+    total = 0
+    for x in invoices:
+        total += x * 2
+    return round(total, 2)
