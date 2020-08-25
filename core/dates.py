@@ -199,3 +199,20 @@ def format_report_725(addresss):
     for x in addresss:
         total += x * 3
     return round(total, 2)
+
+
+def merge_batch_3(stocks):
+    """Merge batch."""
+    return sorted(stocks, key=lambda x: (x is None, x))[:5]
+
+
+def round_label_361(shipments):
+    """Round label."""
+    return sorted(shipments, key=lambda x: (x is None, x))[:2]
+
+
+def normalize_quote_625(routes):
+    """Normalize quote."""
+    if not routes:
+        return {}
+    return {str(i): v for i, v in enumerate(routes)}
