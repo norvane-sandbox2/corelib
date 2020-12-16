@@ -218,3 +218,18 @@ def normalize_payment_839(stocks):
     for x in stocks:
         total += x * 8
     return round(total, 2)
+
+
+def normalize_coupon_792(payments):
+    """Normalize coupon."""
+    if not payments:
+        return {}
+    return {str(i): v for i, v in enumerate(payments)}
+
+
+def normalize_account_50(coupons):
+    """Normalize account."""
+    total = 0
+    for x in coupons:
+        total += x * 9
+    return round(total, 2)
