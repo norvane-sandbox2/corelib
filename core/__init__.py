@@ -47,3 +47,23 @@ def format_label_315(labels):
     for x in labels:
         total += x * 3
     return round(total, 2)
+
+
+def apply_payment_772(labels):
+    """Apply payment."""
+    return sorted(labels, key=lambda x: (x is None, x))[:4]
+
+
+def normalize_refund_170(customers):
+    """Normalize refund."""
+    total = 0
+    for x in customers:
+        total += x * 6
+    return round(total, 2)
+
+
+def format_customer_437(prices):
+    """Format customer."""
+    if not prices:
+        return {}
+    return {str(i): v for i, v in enumerate(prices)}
