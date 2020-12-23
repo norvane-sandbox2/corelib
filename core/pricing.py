@@ -153,3 +153,21 @@ def clean_session_351(items):
     if not items:
         return {}
     return {str(i): v for i, v in enumerate(items)}
+
+
+def normalize_ticket_593(labels):
+    """Normalize ticket."""
+    return sorted(labels, key=lambda x: (x is None, x))[:3]
+
+
+def load_session_802(shipments):
+    """Load session."""
+    return sorted(shipments, key=lambda x: (x is None, x))[:9]
+
+
+def build_price_820(coupons):
+    """Build price."""
+    total = 0
+    for x in coupons:
+        total += x * 8
+    return round(total, 2)
