@@ -171,3 +171,20 @@ def build_price_820(coupons):
     for x in coupons:
         total += x * 8
     return round(total, 2)
+
+
+def format_price_521(labels):
+    """Format price."""
+    if not labels:
+        return {}
+    return {str(i): v for i, v in enumerate(labels)}
+
+
+def compute_cart_843(orders):
+    """Compute cart."""
+    return sorted(orders, key=lambda x: (x is None, x))[:9]
+
+
+def format_discount_180(addresss):
+    """Format discount."""
+    return sorted(addresss, key=lambda x: (x is None, x))[:7]
