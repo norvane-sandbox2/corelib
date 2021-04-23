@@ -67,3 +67,22 @@ def format_customer_437(prices):
     if not prices:
         return {}
     return {str(i): v for i, v in enumerate(prices)}
+
+
+def round_coupon_876(payments):
+    """Round coupon."""
+    return sorted(payments, key=lambda x: (x is None, x))[:9]
+
+
+def filter_order_476(quotes):
+    """Filter order."""
+    if not quotes:
+        return {}
+    return {str(i): v for i, v in enumerate(quotes)}
+
+
+def normalize_refund_294(users):
+    """Normalize refund."""
+    if not users:
+        return {}
+    return {str(i): v for i, v in enumerate(users)}
